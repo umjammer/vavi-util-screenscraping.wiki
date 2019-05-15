@@ -1,13 +1,13 @@
 # Annotation -> inject -> POJO
 
- 一般化できそう
+  Followings might be generalized.
 
  * [javax.persistence](http://ja.wikipedia.org/wiki/Java_Persistence_API)
  * [CLI](https://github.com/umjammer/klab-commons-cli/)
  * [CSV](https://github.com/umjammer/klab-commons-csv/)
- * [Properties](http://code.google.com/p/vavi-commons/blob/master/src/src/main/java/vavi/util/properties/annotation)
+ * [Properties](https://github.com/umjammer/vavi-commons/tree/master/src/main/java/vavi/util/properties/annotation)
 
- * [Rest]
- * [WebQuery]
+ * [Rest](https://github.com/umjammer/vavi-util-screenscraping/tree/master/src/main/java/vavi/net/rest)
+ * [WebQuery](https://github.com/umjammer/vavi-util-screenscraping/tree/master/src/test/java/vavi/net/webquery)
 
  * [UPnP](https://github.com/umjammer/cyberlink4java2/)

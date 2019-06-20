@@ -11,3 +11,21 @@
  * [WebQuery](https://github.com/umjammer/vavi-util-screenscraping/tree/master/src/test/java/vavi/net/webquery)
 
  * [UPnP](https://github.com/umjammer/cyberlink4java2/)
+
+ * Regex
+
+```java
+@Regex("(.+)://(.+)/(.+)")
+class Foo {
+  @Group(1)
+  String scheme;
+  @Group(2)
+  String host;
+  @Group(3)
+  String path;
+}
+
+public static void main(String[] args) {
+    Regex.Util.bind("https://foo.com/bar", new Foo());
+        :
+```

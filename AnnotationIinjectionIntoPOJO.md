@@ -7,7 +7,7 @@
  * [CSV](https://github.com/umjammer/klab-commons-csv/)
  * [Properties](https://github.com/umjammer/vavi-commons/tree/master/src/main/java/vavi/util/properties/annotation)
 
- * [Rest](https://github.com/umjammer/vavi-util-screenscraping/tree/master/src/main/java/vavi/net/rest)
+ * [Rest](https://github.com/umjammer/vavi-util-screenscraping/tree/master/src/test/java/vavi/net/rest)
  * [WebQuery](https://github.com/umjammer/vavi-util-screenscraping/tree/master/src/test/java/vavi/net/webquery)
 
  * [UPnP](https://github.com/umjammer/cyberlink4java2/)

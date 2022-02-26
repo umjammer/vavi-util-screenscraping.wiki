@@ -22,4 +22,4 @@ public interface Scraper<I, O> {
  * その中身は `XPath` で指定して
  * `POJO` のリストでほしい
 
-で、それ以外は何もしたくないと決め打ちすればおのずと上記の仕様が出てきた。
+で、それ以外は何もしたくないと決め打ちすればおのずと[仕様](https://github.com/umjammer/vavi-util-screenscraping)が出てきた。

@@ -3,7 +3,7 @@
 私は音楽を聞くのが趣味の一つです。iPod と iTunes を使っています。自分の持っているすべての音楽を一元管理できるってのは世界観が変わるよと言われてやってみました。たしかに世界観は変わったのですが、デジタル潔癖症<sup>[1]</sup>を罹患している私は思わぬところでハマってしまいました。楽曲の情報をすべて埋めてやらないと気が済まないんです。 楽曲のタイトルとアルバムはたいてい iTunes が勝手にデータベースから取ってきてくれるので問題ありません。まずハマったのはすべてのアルバムのジャケットをそろえることです。600x600 pixel のジャケットを揃えるのにものすごい労力を費やしたものです。
 
 ジャケ写取得参考ソフト
-- [iGCover](https://ja.osdn.net/projects/sfnet_igcover/)
+- [iGCover](https://igcover.sourceforge.net/)
 - なければアマゾンのユーザーがアップロードしたジャケ写
 - それでもなければ [discogs.com](https://www.discogs.com/)
 - [CoverLoad](https://coverloadapp.com/) Apple Music.app のジャケ写のはず

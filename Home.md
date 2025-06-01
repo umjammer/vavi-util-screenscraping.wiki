@@ -31,12 +31,12 @@ Music.app から iTunesLibrary.framework を使用して取得するようにな
 Music Library.musiclibrary -> iTunesLibrary.framework (artist, title) -> Selenium -> JASRAC DB -> xpath (composer) -> TSV file
 ```
 
-JASRAC のデータベース内の人名は変な規則で正規化されてるので普通に[読みやすくしてやる](https://github.com/umjammer/vavi-util-screenscraping/blob/master/src/test/java/iTunes2.java#L372-L388)必要があります。
+JASRAC のデータベース内の人名は変な規則で正規化されてるので普通に[読みやすくしてやる](https://github.com/umjammer/vavi-util-screenscraping/blob/master/src/test/java/iTunes.java#L369-L394)必要があります。
 あと alias も同時に登録されているのでダブリを除かないといけないのですが面倒なのでそのままです。
 
 今までの流れを記述した実際のコードは以下になります。
 
-[iTunes2.java](https://github.com/umjammer/vavi-util-screenscraping/blob/master/src/test/java/iTunes2.java)
+[iTunes.java](https://github.com/umjammer/vavi-util-screenscraping/blob/master/src/test/java/iTunes.java)
 
 HTML を JAXP で扱うパーサーや XPath をアノテーションで扱う機構など水面下では結構いろんな事を行っています。
 お時間がある方はソースを追ってみてください。
